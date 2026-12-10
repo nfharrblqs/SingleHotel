@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#d49ec0"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hotel Management"
+        android:textSize="16sp"
+        android:textColor="#F5F7F6"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Data Tamu"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#222222"
+        android:layout_marginTop="15dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Kelola Data Tamu Hotel"
+        android:textSize="14sp"
+        android:textColor="#222222"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btnTambahTamu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="+ Tambah Tamu"
+        android:textColor="#bc638e"
+        android:backgroundTint="#F5F7F6"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Daftar Tamu"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#222222"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="10dp"/>
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone"/>
+
+    <TextView
+        android:id="@+id/Kosong"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Belum ada data tamu"
+        android:gravity="center"
+        android:textColor="#888888"
+        android:visibility="gone"
+        android:padding="20dp"/>
+
+    <TextView
+        android:id="@+id/TotalTamu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total Tamu : 0"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:padding="12dp"/>
+
+    <EditText
+        android:id="@+id/CariTamu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Cari nama atau ID"
+        android:padding="12dp"
+        android:singleLine="true"
+        android:inputType="text"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/Tamu"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+</LinearLayout>
